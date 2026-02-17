@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Référent Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#accueil" class="logo">
+                <div class="logo-icon">T</div>
+                <span class="logo-text">.ASSOUAN</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#experiences">Expériences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="header-right">
+                <div class="theme-toggle" id="themeToggle"></div>
+                <button class="auth-btn btn btn-primary" id="authBtn">
+                    <i class="fas fa-user"></i>
+                    <span>PR🕔</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="hero-intro">je suis</span>
+                    <h1 class="hero-name">Tossou </h1>
+                    <h3 class="hero-name">Assouan Tossou Comlan Hermann</h3>
+
+                    <p class="status" id="typingStatus"></p>
+                    <p>Transformez vos idées en expériences digitales exceptionnelles.
+                        <span>Spécialisé en développement web, design UI/UX et stratégie digitale.</span>
+                    </p>
+
+                    <div class="hero-btns">
+                        <a href="#projets" class="btn btn-primary">
+                            <i class="fas fa-rocket"></i>
+                            mes projets
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fas fa-paper-plane"></i>
+                            Me contacter
+                        </a>
+                        <a href="assets/cv.pdf" class="btn btn-secondary" download>
+                            <i class="fas fa-paper-plane"></i>
+                            Voir CV
+                        </a>
+                    </div>
+
+                    <div class="social-icons" style="margin-top: 3rem; display: flex; gap: 1rem;">
+                        <a href="#" class="social-icon"
+                            style="width: 50px; height: 50px; background: var(--gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; text-decoration: none; transition: var(--transition);">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-icon"
+                            style="width: 50px; height: 50px; background: var(--gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; text-decoration: none; transition: var(--transition);">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-icon"
+                            style="width: 50px; height: 50px; background: var(--gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; text-decoration: none; transition: var(--transition);">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-icon"
+                            style="width: 50px; height: 50px; background: var(--gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; text-decoration: none; transition: var(--transition);">
+                            <i class="fas fa-file-pdf"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="floating-shapes">
+                        <div class="shape shape-1"></div>
+                        <div class="shape shape-2"></div>
+                        <div class="shape shape-3"></div>
+                    </div>
+                    <img src="assets/Gemini_Generated_Image_9x7vpr9x7vpr9x7v.png" alt="Hermann" class="hero-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expériences -->
+    <section id="experiences" class="experiences">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Expériences Professionnelles</h2>
+                <p class="section-subtitle">Mon parcours et mes réalisations au cours de ma formation</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item animate">
+                    <div class="timeline-content card">
+                        <div class="timeline-date">2025 - Présent</div>
+                        <h3>Référent Digital Junior</h3>
+                        <p class="company">Référencement des solutions digitales</p>
+                        <p>Accompagnement des entreprises dans leur transformation digitale, développement de
+                            solutions innovantes pour des clients.</p>
+                        <div class="skills-tags" style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem;">
+                            <span class="skill-tag"
+                                style="background: rgba(108, 99, 255, 0.1); color: var(--primary-color); padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.9rem;">Leadership</span>
+                            <span class="skill-tag"
+                                style="background: rgba(108, 99, 255, 0.1); color: var(--primary-color); padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.9rem;">Stratégie
+                                & Référencement
+                                Digitale</span>
+                            <span class="skill-tag"
+                                style="background: rgba(108, 99, 255, 0.1); color: var(--primary-color); padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.9rem;">Architecture
+                                Cloud</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item animate">
+                    <div class="timeline-content card">
+                        <div class="timeline-date">2025 - Présent</div>
+                        <h3>Développeur Web/mobile</h3>
+                        <p class="company">innovation web</p>
+                        <p>Développement d'applications web complètes avec React et Flutter, et optimisation des
+                            performances.</p>
+                        <div class="skills-tags" style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem;">
+                            <span class="skill-tag"
+                                style="background: rgba(108, 99, 255, 0.1); color: var(--primary-color); padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.9rem;">Laravel
+                                12</span>
+                            <span class="skill-tag"
+                                style="background: rgba(108, 99, 255, 0.1); color: var(--primary-color); padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.9rem;">Git
+                                bash</span>
+                            <span class="skill-tag"
+                                style="background: rgba(108, 99, 255, 0.1); color: var(--primary-color); padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.9rem;">My
+                                SQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item animate">
+                    <div class="timeline-content card">
+                        <div class="timeline-date">2025 - Présent</div>
+                        <h3>Designer UI/UX</h3>
+                        <p class="company">innovation web</p>
+                        <p>Conception d'interfaces utilisateur et développement frontend pour des applications web et
+                            mobiles avec focus sur l'expérience utilisateur.</p>
+                        <div class="skills-tags" style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem;">
+                            <span class="skill-tag"
+                                style="background: rgba(108, 99, 255, 0.1); color: var(--primary-color); padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.9rem;">UI/UX
+                                Design</span>
+                            <span class="skill-tag"
+                                style="background: rgba(108, 99, 255, 0.1); color: var(--primary-color); padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.9rem;">Figma</span>
+                            <span class="skill-tag"
+                                style="background: rgba(108, 99, 255, 0.1); color: var(--primary-color); padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.9rem;">Canva</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projets -->
+    <section id="projets" class="projets" style="background: rgba(108, 99, 255, 0.03);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Projets Réalisés</h2>
+                <p class="section-subtitle">Une sélection de mes réalisations les plus significatives</p>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card animate">
+                    <img src="assets/workplace-shop.png" alt="E-commerce" class="project-image">
+                    <div class="project-overlay">
+                        <h3>Plateforme E-commerce WORKPLACE-SHOP</h3>
+                        <p>Solution complète de vente en ligne avec système de paiement sécurisé et dashboard
+                            .</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">WordPress</span>
+                            <span class="tech-tag">WooCommerce</span>
+                            <span class="tech-tag">Stripe</span>
+                            <span class="tech-tag">Dokan</span>
+                        </div>
+                        <a href="https://workplace-shop.page.gd/" class="btn btn-primary" style="margin-top: 1rem;">
+                            <i class="fas fa-external-link-alt"></i>
+                            Voir le projet
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card animate">
+                    <img src="assets/preschool.png" alt="Application Mobile" class="project-image">
+                    <div class="project-overlay">
+                        <h3>Plateforme de téléchargement de Romans pour éléves</h3>
+                        <p>Plateforme de téléchargement de Romans pour éléves avec système de paiement sécurisé et
+                            dashboard.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Laravel 12</span>
+                            <span class="tech-tag">HTML/CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                        <a href="#" class="btn btn-primary" style="margin-top: 1rem;">
+                            <i class="fas fa-external-link-alt"></i>
+                            Voir le projet
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card animate">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Dashboard Analytique" class="project-image">
+                    <div class="project-overlay">
+                        <h3>Dashboard Analytique en Temps Réel</h3>
+                        <p>Tableau de bord interactif pour la visualisation de données complexes avec mises à jour en
+                            temps réel.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">D3.js</span>
+                            <span class="tech-tag">WebSockets</span>
+                            <span class="tech-tag">Python</span>
+                        </div>
+                        <a href="#" class="btn btn-primary" style="margin-top: 1rem;">
+                            <i class="fas fa-external-link-alt"></i>
+                            Voir le projet
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mes Services</h2>
+                <p class="section-subtitle">Des solutions complètes pour votre transformation digitale</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card card animate">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Conception d'interfaces intuitives et d'expériences utilisateur mémorables pour vos applications
+                        web et mobiles.</p>
+                    <div class="skills-cloud">
+                        <span class="skill-item">Figma</span>
+                        <span class="skill-item">Adobe XD</span>
+                        <span class="skill-item">Sketch</span>
+                        <span class="skill-item">Prototypage</span>
+                        <span class="skill-item">Wireframing</span>
+                    </div>
+                </div>
+
+                <div class="service-card card animate">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Développement Web</h3>
+                    <p>Création de sites web et applications performantes, responsives et optimisées pour le
+                        référencement.</p>
+                    <div class="skills-cloud">
+                        <span class="skill-item">HTML/CSS</span>
+                        <span class="skill-item">JavaScript</span>
+                        <span class="skill-item">React</span>
+                        <span class="skill-item">PHP/Laravel</span>
+                        <span class="skill-item">WordPress</span>
+                    </div>
+                </div>
+
+                <div class="service-card card animate">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Développement Mobile</h3>
+                    <p>Applications mobiles cross-platform performantes pour iOS et Android avec une expérience
+                        utilisateur fluide.</p>
+                    <div class="skills-cloud">
+                        <span class="skill-item">Flutter</span>
+                        <span class="skill-item">React Native</span>
+                        <span class="skill-item">Dart</span>
+                        <span class="skill-item">Firebase</span>
+                        <span class="skill-item">API REST</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Témoignages -->
+            <div class="section-header" style="margin-top: 6rem;">
+                <h2 class="section-title">Témoignages Clients</h2>
+                <p class="section-subtitle">Ce que disent mes clients après collaboration</p>
+            </div>
+
+            <div class="testimonials-slider">
+                <div class="swiper testimonialsSwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="testimonial-card card">
+                                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client"
+                                    class="client-avatar">
+                                <h3>Thomas Laurent</h3>
+                                <p class="company">CEO, TechSolutions</p>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p>"Hermann a transformé notre présence en ligne. Le site qu'il a développé a augmenté
+                                    nos conversions de 40% en seulement 3 mois."</p>
+                                <div class="satisfaction-chart">
+                                    <canvas id="satisfactionChart1"></canvas>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="testimonial-card card">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client"
+                                    class="client-avatar">
+                                <h3>Marie Dubois</h3>
+                                <p class="company">Directrice Marketing, InnovCorp</p>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <p>"Une approche professionnelle et des résultats qui dépassent nos attentes.
+                                    L'application mobile est un succès auprès de nos utilisateurs."</p>
+                                <div class="satisfaction-chart">
+                                    <canvas id="satisfactionChart2"></canvas>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="testimonial-card card">
+                                <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="Client"
+                                    class="client-avatar">
+                                <h3>Jean Martin</h3>
+                                <p class="company">PDG, FinTech Pro</p>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p>"Le projet a été livré dans les délais avec une qualité exceptionnelle. Hermann est
+                                    devenu un partenaire stratégique pour notre transformation digitale."</p>
+                                <div class="satisfaction-chart">
+                                    <canvas id="satisfactionChart3"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact" style="background: rgba(108, 99, 255, 0.03);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contactez-moi</h2>
+                <p class="section-subtitle">Discutons de votre projet et voyons comment je peux vous aider</p>
+            </div>
+
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label class="form-label">Votre nom</label>
+                            <input type="text" class="form-control" placeholder="John Doe" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Votre email</label>
+                            <input type="email" class="form-control" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Sujet</label>
+                        <input type="text" class="form-control" placeholder="Développement d'application mobile"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Type de projet</label>
+                        <select class="form-control" required>
+                            <option value="">Sélectionnez un type de projet</option>
+                            <option value="web">Site Web</option>
+                            <option value="mobile">Application Mobile</option>
+                            <option value="design">UI/UX Design</option>
+                            <option value="consulting">Consulting Digital</option>
+                            <option value="other">Autre</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" rows="6" placeholder="Décrivez votre projet en détail..."
+                            required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Budget estimé</label>
+                        <div class="budget-slider" style="margin-top: 1rem;">
+                            <input type="range" min="1000" max="50000" step="500" value="10000" class="form-control"
+                                style="padding: 0;">
+                            <div style="display: flex; justify-content: space-between; margin-top: 0.5rem;">
+                                <span>1 000 €</span>
+                                <span id="budgetValue">10 000 €</span>
+                                <span>50 000 €</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 2rem;">
+                        <i class="fas fa-paper-plane"></i>
+                        Envoyer la demande
+                    </button>
+                </form>
+            </div>
+
+            <!-- Équipe -->
+            <div class="section-header" style="margin-top: 6rem;">
+                <h2 class="section-title">Mon Équipe</h2>
+                <p class="section-subtitle">Les experts qui m'accompagnent sur vos projets</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-member animate">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Jean Dupont" class="member-avatar">
+                    <h3>Jean Dupont</h3>
+                    <p class="role">Développeur Frontend Senior</p>
+                    <p>Spécialiste React & Vue.js avec 8 ans d'expérience</p>
+                    <div class="social-links"
+                        style="display: flex; gap: 1rem; justify-content: center; margin-top: 1rem;">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="team-member animate">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Marie Lambert"
+                        class="member-avatar">
+                    <h3>Marie Lambert</h3>
+                    <p class="role">Designer UI/UX</p>
+                    <p>Créative passionnée par l'expérience utilisateur</p>
+                    <div class="social-links"
+                        style="display: flex; gap: 1rem; justify-content: center; margin-top: 1rem;">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+
+                <div class="team-member animate">
+                    <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="Paul Martin" class="member-avatar">
+                    <h3>Paul Martin</h3>
+                    <p class="role">Développeur Backend</p>
+                    <p>Expert Node.js, Python et architectures cloud</p>
+                    <div class="social-links"
+                        style="display: flex; gap: 1rem; justify-content: center; margin-top: 1rem;">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="team-member animate">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Sophie Bernard"
+                        class="member-avatar">
+                    <h3>Sophie Bernard</h3>
+                    <p class="role">Cheffe de Projet Digital</p>
+                    <p>Gestion de projets complexes et relation client</p>
+                    <div class="social-links"
+                        style="display: flex; gap: 1rem; justify-content: center; margin-top: 1rem;">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fas fa-globe"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard (caché par défaut) -->
+    <section id="dashboard" class="dashboard-section">
+        <div class="container dashboard-container">
+            <div class="dashboard-sidebar card">
+                <div class="user-profile"
+                    style="text-align: center; padding: 2rem; border-bottom: 1px solid rgba(108, 99, 255, 0.1);">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80"
+                        alt="Admin"
+                        style="width: 80px; height: 80px; border-radius: 50%; margin-bottom: 1rem; border: 3px solid var(--primary-color);">
+                    <h3 style="margin-bottom: 0.5rem;">Hermann</h3>
+                    <p style="color: var(--text-light); font-size: 0.9rem;">Administrateur</p>
+                </div>
+
+                <ul class="dashboard-menu">
+                    <li><a href="#dashboard-home" class="active" data-tab="home">
+                            <i class="fas fa-home"></i>
+                            Tableau de bord
+                        </a></li>
+                    <li><a href="#dashboard-projects" data-tab="projects">
+                            <i class="fas fa-project-diagram"></i>
+                            Projets
+                        </a></li>
+                    <li><a href="#dashboard-services" data-tab="services">
+                            <i class="fas fa-cogs"></i>
+                            Services
+                        </a></li>
+                    <li><a href="#dashboard-testimonials" data-tab="testimonials">
+                            <i class="fas fa-comments"></i>
+                            Témoignages
+                        </a></li>
+                    <li><a href="#dashboard-skills" data-tab="skills">
+                            <i class="fas fa-code"></i>
+                            Compétences
+                        </a></li>
+                    <li><a href="#dashboard-theme" data-tab="theme">
+                            <i class="fas fa-palette"></i>
+                            Apparence
+                        </a></li>
+                    <li><a href="#dashboard-editor" data-tab="editor">
+                            <i class="fas fa-edit"></i>
+                            Éditeur de code
+                        </a></li>
+                    <li><a href="#dashboard-settings" data-tab="settings">
+                            <i class="fas fa-sliders-h"></i>
+                            Paramètres
+                        </a></li>
+                </ul>
+
+                <div style="padding: 2rem; border-top: 1px solid rgba(108, 99, 255, 0.1);">
+                    <button class="btn btn-primary" id="logoutBtn" style="width: 100%;">
+                        <i class="fas fa-sign-out-alt"></i>
+                        Déconnexion
+                    </button>
+                </div>
+            </div>
+
+            <div class="dashboard-content card">
+                <div class="dashboard-header">
+                    <h2 id="dashboardTitle">Tableau de bord</h2>
+                    <div class="dashboard-stats" style="display: flex; gap: 1rem;">
+                        <div style="background: rgba(108, 99, 255, 0.1); padding: 0.5rem 1rem; border-radius: 8px;">
+                            <span style="font-size: 0.9rem; color: var(--text-light);">En ligne</span>
+                            <div style="display: flex; align-items: center; gap: 0.5rem;">
+                                <div
+                                    style="width: 8px; height: 8px; background: var(--success-color); border-radius: 50%;">
+                                </div>
+                                <span style="font-weight: 600;">Actif</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contenu des onglets du dashboard -->
+                <div id="dashboard-tab-content">
+                    <!-- Le contenu sera chargé dynamiquement -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal d'authentification -->
+    <div class="auth-modal" id="authModal">
+        <div class="auth-box card">
+            <button class="auth-close" id="authClose">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <div class="section-header" style="margin-bottom: 2rem;">
+                <h2 class="section-title">Accès Admin</h2>
+                <p class="section-subtitle">Connectez-vous pour gérer votre portfolio</p>
+            </div>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label class="form-label">Nom d'utilisateur</label>
+                    <input type="text" class="form-control" id="username" placeholder="admin" required>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Mot de passe</label>
+                    <input type="password" class="form-control" id="password" placeholder="••••••••" required>
+                </div>
+
+                <div class="form-group" style="display: flex; justify-content: space-between; align-items: center;">
+                    <label style="display: flex; align-items: center; gap: 0.5rem;">
+                        <input type="checkbox" id="rememberMe">
+                        <span>Se souvenir de moi</span>
+                    </label>
+
+                    <a href="#" style="color: var(--primary-color); text-decoration: none;">Mot de passe oublié ?</a>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1.5rem;">
+                    <i class="fas fa-sign-in-alt"></i>
+                    Se connecter
+                </button>
+
+                <div style="text-align: center; margin-top: 1.5rem; color: var(--text-light); font-size: 0.9rem;">
+                    <p>Identifiants de démonstration : admin / admin123</p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3 class="footer-title">Portfolio Hermann</h3>
+                    <p style="color: #A0A0C0; margin-bottom: 1.5rem;">Référent Digital passionné par la création
+                        d'expériences digitales exceptionnelles.</p>
+                    <div class="social-icons" style="display: flex; gap: 1rem;">
+                        <a href="#" style="color: white; font-size: 1.2rem;"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" style="color: white; font-size: 1.2rem;"><i class="fab fa-github"></i></a>
+                        <a href="#" style="color: white; font-size: 1.2rem;"><i class="fab fa-twitter"></i></a>
+                        <a href="#" style="color: white; font-size: 1.2rem;"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Liens rapides</h3>
+                    <ul class="footer-links">
+                        <li><a href="#accueil"><i class="fas fa-chevron-right"></i> Accueil</a></li>
+                        <li><a href="#experiences"><i class="fas fa-chevron-right"></i> Expériences</a></li>
+                        <li><a href="#projets"><i class="fas fa-chevron-right"></i> Projets</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> UI/UX Design</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Développement Web</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Développement Mobile</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Consulting Digital</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Formation</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Newsletter</h3>
+                    <p style="color: #A0A0C0; margin-bottom: 1.5rem;">Abonnez-vous pour recevoir mes dernières
+                        réalisations et conseils.</p>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Votre email">
+                        <button type="submit" class="btn btn-primary" style="padding: 0.8rem 1.5rem;">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2023 Tossou Assouan Tossou Comlan Hermann. Tous droits réservés.</p>
+                <p style="margin-top: 0.5rem;">Conçu avec <i class="fas fa-heart"
+                        style="color: var(--accent-color);"></i> et <i class="fas fa-coffee"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
